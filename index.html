@@ -30,35 +30,38 @@ name="author"content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
 
 
   </head>
-  <body></body>
-     <div class="overlay"></div>
-     <header class="px-5 p-3 text-white fixed-top">
+  <body class="bg-light">
+ <body class="bg-light">
+
+<header class="px-5 p-3 text-white fixed-top">
     <div class="d-flex justify-content-between align-items-center">
+
         <h3 class="mb-0">Portfolio</h3>
 
-        <h3 class="float-md-start text-center">Portfolio</h3>
-          <nav class="nav nav-masthead justify-content-center float-md-end">
+        <nav class="nav nav-masthead justify-content-center">
             <a class="nav-link active" aria-current="page" href="#">Home</a>
             <a class="nav-link" href="#about-us">About us</a>
             <a class="nav-link" href="#projects">Projects</a>
             <a class="nav-link" href="#contact">Contact</a>
         </nav>
+
     </div>
-</header>
+</header>    
 
   
-<div class="banner-wrap vh-100 w-100 text-white">
+<div class="banner-wrap vh-100 vw-100 d-flex align-items-center justify-content-center text-white">
 
-    <main class="d-flex flex-column align-items-center justify-content-center text-center h-100">
+    <div class="overlay"></div>
+
+    <main class="h-75 text-center">
 
         <h1 class="display-1">I am Lorraine Malete</h1>
 
-        <p class="lead">Fullstack Developer, Project Manager. Entrepreneur</p>
+        <span class="lead" id="typed"></span>
 
     </main>
 
 </div>
-
    
 <section id="about-us">
   <div class="container p-5">
@@ -112,12 +115,6 @@ name="author"content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
               products and continuously expanding my skills.
             </p>
           </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
  
             </div>
           </div>
@@ -236,6 +233,21 @@ name="author"content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
           header.classList.toggle("scrolling", window.scrollY > 0)
         })      
     </script>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+<script>
+    var typed = new Typed('#typed', {
+        strings: [
+            'Project Coordinator',
+            'Full Stack Developer',
+            'Entrepreneur',
+            'Aspiring Project Manager'
+        ],
+        loop: true,
+        typeSpeed: 75,
+        shuffle: true
+    });
+</script>
 
   </body>
 </html>
