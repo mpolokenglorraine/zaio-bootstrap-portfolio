@@ -137,3 +137,13 @@ header {
     padding: 0.5rem 0;
     margin-left: 1rem;
 } 
+header {
+    background: black;
+      opacity: 80%;
+}
+
+.scrolling {
+    background: black;
+    opacity: 90%;
+    transition: all 0.5s;
+}
